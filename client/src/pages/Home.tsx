@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/button";
+import { responsiveImg } from "@/lib/img";
 import { Card } from "@/components/ui/card";
 import { Link } from "wouter";
 import {
@@ -48,7 +49,8 @@ export default function Home({ detectedCity }: HomeProps) {
       <section className="relative min-h-[80vh] md:min-h-[90vh] flex items-center overflow-hidden bg-primary">
         <div className="absolute inset-0 z-0">
           <img
-            src={HERO_IMAGES.home}
+            {...responsiveImg(HERO_IMAGES.home)}
+            fetchPriority="high"
             alt="New construction home built by Innovate Building Inc in Newton, MA — licensed general contractor serving Greater Boston"
             className="w-full h-full object-cover"
           />
@@ -228,7 +230,7 @@ export default function Home({ detectedCity }: HomeProps) {
               <Link key={i} href={localePath("/portfolio")}>
                 <div className="relative group overflow-hidden rounded-lg cursor-pointer">
                   <img
-                    src={project.src}
+                    {...responsiveImg(project.src, "(min-width: 1024px) 33vw, 50vw")}
                     alt={project.alt}
                     className="w-full h-[160px] sm:h-[220px] md:h-[280px] object-cover rounded-lg"
                     loading={i < 3 ? undefined : "lazy"}

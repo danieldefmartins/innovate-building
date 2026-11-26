@@ -1,0 +1,362 @@
+{
+ "/images/007c6dcb-df1c-40eb-86b1-0f8aba58d123.jpg": {
+  "base": "/images/opt/007c6dcb-df1c-40eb-86b1-0f8aba58d123",
+  "widths": [
+   480,
+   768,
+   1200
+  ]
+ },
+ "/images/03e272b4-694b-4a60-bb6c-a60bb2927a4c.jpg": {
+  "base": "/images/opt/03e272b4-694b-4a60-bb6c-a60bb2927a4c",
+  "widths": [
+   480,
+   768,
+   1280
+  ]
+ },
+ "/images/0ec4b0d6-3fb8-49a6-813b-b88866926b66.jpg": {
+  "base": "/images/opt/0ec4b0d6-3fb8-49a6-813b-b88866926b66",
+  "widths": [
+   480,
+   768,
+   1200
+  ]
+ },
+ "/images/10e52018-dc13-4879-8628-bfa906abd425.jpg": {
+  "base": "/images/opt/10e52018-dc13-4879-8628-bfa906abd425",
+  "widths": [
+   480,
+   768,
+   1200
+  ]
+ },
+ "/images/15331c74-e597-45d2-9306-07925037e38e.jpg": {
+  "base": "/images/opt/15331c74-e597-45d2-9306-07925037e38e",
+  "widths": [
+   480,
+   768,
+   1200
+  ]
+ },
+ "/images/18ff43a8-9118-4267-b7d4-ea3274361f3f.jpg": {
+  "base": "/images/opt/18ff43a8-9118-4267-b7d4-ea3274361f3f",
+  "widths": [
+   480,
+   768,
+   900
+  ]
+ },
+ "/images/2806dc8e-2499-4d7c-b737-1de435ac7cfe.jpg": {
+  "base": "/images/opt/2806dc8e-2499-4d7c-b737-1de435ac7cfe",
+  "widths": [
+   480,
+   768,
+   1280
+  ]
+ },
+ "/images/51bb4475-9338-40a4-8ba0-f6052b36d22a.jpg": {
+  "base": "/images/opt/51bb4475-9338-40a4-8ba0-f6052b36d22a",
+  "widths": [
+   480,
+   768,
+   1200
+  ]
+ },
+ "/images/9215a924-2fbf-4629-8126-185a6e9885e5.jpg": {
+  "base": "/images/opt/9215a924-2fbf-4629-8126-185a6e9885e5",
+  "widths": [
+   480,
+   768,
+   1200
+  ]
+ },
+ "/images/IMG_0072.jpeg": {
+  "base": "/images/opt/IMG_0072",
+  "widths": [
+   480,
+   768,
+   1280
+  ]
+ },
+ "/images/IMG_0086.jpeg": {
+  "base": "/images/opt/IMG_0086",
+  "widths": [
+   480,
+   768,
+   1280
+  ]
+ },
+ "/images/IMG_0115.jpeg": {
+  "base": "/images/opt/IMG_0115",
+  "widths": [
+   480,
+   768,
+   1280
+  ]
+ },
+ "/images/IMG_0164.jpeg": {
+  "base": "/images/opt/IMG_0164",
+  "widths": [
+   480,
+   768,
+   1280
+  ]
+ },
+ "/images/IMG_0201.jpeg": {
+  "base": "/images/opt/IMG_0201",
+  "widths": [
+   480,
+   768,
+   1280
+  ]
+ },
+ "/images/IMG_0334.jpeg": {
+  "base": "/images/opt/IMG_0334",
+  "widths": [
+   480,
+   768,
+   1280
+  ]
+ },
+ "/images/IMG_0335.jpeg": {
+  "base": "/images/opt/IMG_0335",
+  "widths": [
+   480,
+   768,
+   1280
+  ]
+ },
+ "/images/IMG_0343.jpeg": {
+  "base": "/images/opt/IMG_0343",
+  "widths": [
+   480,
+   768,
+   1280
+  ]
+ },
+ "/images/IMG_0454.jpeg": {
+  "base": "/images/opt/IMG_0454",
+  "widths": [
+   480,
+   768,
+   1280
+  ]
+ },
+ "/images/IMG_0895.jpeg": {
+  "base": "/images/opt/IMG_0895",
+  "widths": [
+   480,
+   768,
+   1167
+  ]
+ },
+ "/images/IMG_0900.jpeg": {
+  "base": "/images/opt/IMG_0900",
+  "widths": [
+   480,
+   768,
+   1280
+  ]
+ },
+ "/images/IMG_1486.jpeg": {
+  "base": "/images/opt/IMG_1486",
+  "widths": [
+   480,
+   768,
+   1280
+  ]
+ },
+ "/images/IMG_2317.jpeg": {
+  "base": "/images/opt/IMG_2317",
+  "widths": [
+   480,
+   768,
+   1280
+  ]
+ },
+ "/images/IMG_2319.jpeg": {
+  "base": "/images/opt/IMG_2319",
+  "widths": [
+   480,
+   768,
+   1280
+  ]
+ },
+ "/images/IMG_2327.jpeg": {
+  "base": "/images/opt/IMG_2327",
+  "widths": [
+   480,
+   768,
+   1280
+  ]
+ },
+ "/images/IMG_2474.jpeg": {
+  "base": "/images/opt/IMG_2474",
+  "widths": [
+   480,
+   768,
+   1280
+  ]
+ },
+ "/images/IMG_2924.jpeg": {
+  "base": "/images/opt/IMG_2924",
+  "widths": [
+   480,
+   768,
+   1280
+  ]
+ },
+ "/images/IMG_2931.jpeg": {
+  "base": "/images/opt/IMG_2931",
+  "widths": [
+   480,
+   768,
+   1280
+  ]
+ },
+ "/images/IMG_2945.jpeg": {
+  "base": "/images/opt/IMG_2945",
+  "widths": [
+   480,
+   768,
+   1280
+  ]
+ },
+ "/images/IMG_5637.jpeg": {
+  "base": "/images/opt/IMG_5637",
+  "widths": [
+   480,
+   768,
+   1280
+  ]
+ },
+ "/images/IMG_5776.jpeg": {
+  "base": "/images/opt/IMG_5776",
+  "widths": [
+   480,
+   768,
+   1280
+  ]
+ },
+ "/images/IMG_5777.jpeg": {
+  "base": "/images/opt/IMG_5777",
+  "widths": [
+   480,
+   768,
+   1280
+  ]
+ },
+ "/images/IMG_6301.jpeg": {
+  "base": "/images/opt/IMG_6301",
+  "widths": [
+   480,
+   768,
+   1280
+  ]
+ },
+ "/images/IMG_6345.JPG": {
+  "base": "/images/opt/IMG_6345",
+  "widths": [
+   480,
+   768,
+   1280
+  ]
+ },
+ "/images/IMG_6459.jpeg": {
+  "base": "/images/opt/IMG_6459",
+  "widths": [
+   480,
+   768,
+   1280
+  ]
+ },
+ "/images/IMG_7399.jpeg": {
+  "base": "/images/opt/IMG_7399",
+  "widths": [
+   480,
+   768,
+   1280
+  ]
+ },
+ "/images/IMG_7407.jpeg": {
+  "base": "/images/opt/IMG_7407",
+  "widths": [
+   480,
+   768,
+   1280
+  ]
+ },
+ "/images/IMG_8249.jpeg": {
+  "base": "/images/opt/IMG_8249",
+  "widths": [
+   480,
+   768,
+   1280
+  ]
+ },
+ "/images/IMG_8253.jpeg": {
+  "base": "/images/opt/IMG_8253",
+  "widths": [
+   480,
+   768,
+   1280
+  ]
+ },
+ "/images/IMG_8255.jpeg": {
+  "base": "/images/opt/IMG_8255",
+  "widths": [
+   480,
+   768,
+   1280
+  ]
+ },
+ "/images/IMG_9086.jpeg": {
+  "base": "/images/opt/IMG_9086",
+  "widths": [
+   480,
+   768,
+   1280
+  ]
+ },
+ "/images/IMG_9092.jpeg": {
+  "base": "/images/opt/IMG_9092",
+  "widths": [
+   480,
+   768,
+   1280
+  ]
+ },
+ "/images/IMG_9115.jpeg": {
+  "base": "/images/opt/IMG_9115",
+  "widths": [
+   480,
+   768,
+   1280
+  ]
+ },
+ "/images/bcb80092-ad75-422e-bc7b-bbf75414d966.jpg": {
+  "base": "/images/opt/bcb80092-ad75-422e-bc7b-bbf75414d966",
+  "widths": [
+   480,
+   768,
+   1280
+  ]
+ },
+ "/images/ebd04d3e-e565-48a2-8841-4df8efcdf14f.jpg": {
+  "base": "/images/opt/ebd04d3e-e565-48a2-8841-4df8efcdf14f",
+  "widths": [
+   480,
+   768,
+   1200
+  ]
+ },
+ "/images/f573d1ea-0241-4c97-9ac9-d27ec1871f6b.jpg": {
+  "base": "/images/opt/f573d1ea-0241-4c97-9ac9-d27ec1871f6b",
+  "widths": [
+   480,
+   768,
+   1280
+  ]
+ }
+}

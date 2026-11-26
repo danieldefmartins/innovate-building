@@ -1,4 +1,5 @@
 import { Link } from "wouter";
+import { responsiveImg } from "@/lib/img";
 import { useState } from "react";
 import { Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -79,7 +80,7 @@ export default function Blog() {
                   {article.heroImage && (
                     <div className="aspect-[16/10] overflow-hidden">
                       <img
-                        src={article.heroImage}
+                        {...responsiveImg(article.heroImage, "(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw")}
                         alt={article.title}
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                       />

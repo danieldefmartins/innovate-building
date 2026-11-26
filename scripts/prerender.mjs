@@ -29,10 +29,20 @@ fs.rmSync(outDir, { recursive: true, force: true });
 fs.mkdirSync(outDir, { recursive: true });
 
 const fileFor = (route) => (route === "/" ? "index.html" : route.slice(1).replace(/\//g, "__") + ".html");
+// Home hero is the LCP element: let the browser start the right-size WebP before CSS/JS.
+const optimized = JSON.parse(fs.readFileSync(path.join(root, "client/src/data/optimized-images.json"), "utf-8"));
+const hero = optimized[ssr.HERO_IMAGES.home];
+const heroPreload = hero
+  ? `<link rel="preload" as="image" type="image/webp" fetchpriority="high" imagesrcset="${hero.widths
+      .map((w) => `${hero.base}-${w}.webp ${w}w`)
+      .join(", ")}" imagesizes="100vw" />\n  </head>`
+  : "</head>";
+const HOME_ROUTES = new Set(["/", "/es", "/pt"]);
 const write = (route, file) => {
   const body = ssr.render(route);
   if (!body || body.length < 200) throw new Error(`Empty render for ${route}`);
-  const html = template.replace('<div id="root"></div>', `<div id="root">${body}</div>`);
+  let html = template.replace('<div id="root"></div>', `<div id="root">${body}</div>`);
+  if (HOME_ROUTES.has(route)) html = html.replace("</head>", heroPreload);
   if (html === template) throw new Error("index.html has no empty #root to fill");
   fs.writeFileSync(path.join(outDir, file), html);
 };

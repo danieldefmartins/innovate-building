@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/button";
+import { responsiveImg } from "@/lib/img";
 import { Card } from "@/components/ui/card";
 import { Link } from "wouter";
 import {
@@ -96,7 +97,8 @@ export default function CustomIronworkLanding() {
       <section className="relative min-h-[80vh] md:min-h-[90vh] flex items-center overflow-hidden bg-primary">
         <div className="absolute inset-0 z-0">
           <img
-            src={HERO_IMAGES.exterior}
+            {...responsiveImg(HERO_IMAGES.exterior)}
+            fetchPriority="high"
             alt="Custom ironwork by Innovate Building Inc"
             className="w-full h-full object-cover"
           />

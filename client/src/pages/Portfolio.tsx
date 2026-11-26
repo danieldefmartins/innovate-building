@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/button";
+import { responsiveImg } from "@/lib/img";
 import { Link } from "wouter";
 import { Phone, ArrowRight } from "lucide-react";
 import { PHONE_NUMBERS, COMPANY } from "@/lib/constants";
@@ -67,7 +68,7 @@ export default function Portfolio() {
                 className="group relative rounded-xl overflow-hidden cursor-pointer"
               >
                 <img
-                  src={item.src}
+                  {...responsiveImg(item.src, "(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw")}
                   alt={item.alt}
                   className="w-full h-[200px] sm:h-[280px] object-cover"
                   loading={index < 8 ? undefined : "lazy"}

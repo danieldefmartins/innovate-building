@@ -15,3 +15,4 @@ export { SERVICES } from "./data/services";
 export { CITIES } from "./data/cities";
 export { BLOG_ARTICLES } from "./data/blog";
 export { proposals as PROPOSALS } from "./data/proposals";
+export { HERO_IMAGES } from "./data/images";
