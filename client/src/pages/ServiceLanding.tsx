@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/button";
+import { responsiveImg } from "@/lib/img";
 import { Card } from "@/components/ui/card";
 import { Link } from "wouter";
 import { Phone, ArrowRight, CheckCircle2, Star } from "lucide-react";
@@ -42,8 +43,8 @@ export default function ServiceLanding({ service }: ServiceLandingProps) {
   return (
     <div className="min-h-screen">
       <PageMeta
-        title={`${title} in Greater Boston | ${COMPANY.shortName}`}
-        description={`${heroSubtitle.slice(0, 155)}...`}
+        title={lang === "en" && service.metaTitle ? service.metaTitle : `${title} in Greater Boston | ${COMPANY.shortName}`}
+        description={lang === "en" && service.metaDescription ? service.metaDescription : `${heroSubtitle.slice(0, 155)}...`}
         image={images[0]}
       />
       <BreadcrumbSchema items={[
@@ -56,7 +57,7 @@ export default function ServiceLanding({ service }: ServiceLandingProps) {
       <section className="relative bg-primary text-white py-10 md:py-20 lg:py-28">
         {images[0] && (
           <div className="absolute inset-0 z-0">
-            <img src={images[0]} alt="" className="w-full h-full object-cover" />
+            <img {...responsiveImg(images[0])} alt="" className="w-full h-full object-cover" />
             <div className="absolute inset-0 bg-primary/90" />
           </div>
         )}
@@ -112,6 +113,31 @@ export default function ServiceLanding({ service }: ServiceLandingProps) {
         </div>
       </section>
 
+      {/* Local intro (English pages only) */}
+      {lang === "en" && service.intro && (
+        <section className="py-10 md:py-16">
+          <div className="container max-w-3xl">
+            <h2 className="text-display text-2xl sm:text-3xl md:text-4xl mb-6">{service.intro.heading}</h2>
+            <div className="space-y-4 text-lg leading-relaxed text-muted-foreground">
+              {service.intro.paragraphs.map((p, i) => (
+                <p key={i}>{p}</p>
+              ))}
+            </div>
+            {service.intro.links && service.intro.links.length > 0 && (
+              <ul className="mt-6 space-y-2">
+                {service.intro.links.map((l) => (
+                  <li key={l.href}>
+                    <Link href={l.href} className="text-accent font-semibold hover:underline">
+                      {l.label} →
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
+        </section>
+      )}
+
       {/* Features */}
       <section className="bg-card py-10 md:py-16">
         <div className="container">
@@ -141,7 +167,7 @@ export default function ServiceLanding({ service }: ServiceLandingProps) {
                 <Link key={i} href={localePath("/portfolio")}>
                   <div className="group relative rounded-lg overflow-hidden cursor-pointer">
                     <img
-                      src={src}
+                      {...responsiveImg(src, "(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw")}
                       alt={`${title} project ${i + 1}`}
                       className="w-full h-[240px] object-cover group-hover:scale-105 transition-transform duration-300"
                       loading="lazy"

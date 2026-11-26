@@ -12,6 +12,16 @@ export interface CityData {
   lon?: number;
   neighborhoods?: string[];
   zipCodes?: string[];
+  /** Optional SEO title/description (≤60 / ≤155 chars). */
+  metaTitle?: string;
+  metaDescription?: string;
+  /** Optional local section and FAQs (shown on the city page, FAQs also as FAQPage JSON-LD). */
+  local?: {
+    heading: string;
+    paragraphs: string[];
+    links?: { href: string; label: string }[];
+  };
+  faqs?: { q: string; a: string }[];
 }
 
 export const CITIES: CityData[] = [
@@ -616,8 +626,31 @@ export const CITIES: CityData[] = [
     state: "Massachusetts",
     stateAbbr: "MA",
     phone: PHONE_NUMBERS.CHELMSFORD,
-    description: "Licensed general contractor in Chelmsford. Kitchen remodeling, bathroom renovations, home additions, and roofing services.",
-    heroText: "CHELMSFORD'S TRUSTED HOME BUILDING PROFESSIONALS",
+    description: "Licensed general contractor in Chelmsford, MA. Home remodeling, bathroom remodeling, basements, additions, siding and repairs, with permits handled.",
+    heroText: "GENERAL CONTRACTOR & HOME REMODELING IN CHELMSFORD, MA",
+    metaTitle: "General Contractor in Chelmsford, MA | Innovate Building",
+    metaDescription: "Chelmsford, MA general contractor for home remodeling, bathroom remodels, basements, additions, siding and repairs. Permits handled. Free estimates.",
+    neighborhoods: ["Chelmsford Center", "North Chelmsford", "South Chelmsford", "East Chelmsford", "West Chelmsford"],
+    local: {
+      heading: "Remodeling in Chelmsford",
+      paragraphs: [
+        "A lot of Chelmsford homes are post-war capes, ranches and split-levels, with some older colonials around the Center and North Chelmsford. They are solid houses, but by now most of them have a first bathroom that has never been redone, a basement that was half-finished decades ago and wiring or plumbing that has been patched more than once. That is most of the work people call us about in town: bathroom remodels, interior remodeling that opens up small rooms, basement finishing, and repairs that turn into small structural fixes once a wall is open.",
+        "Bathroom remodeling is the most common project. In an older Chelmsford bathroom we usually find a cast-iron tub, galvanized or old copper supply lines and a subfloor that has taken water around the toilet. We price those repairs into the estimate instead of discovering them halfway through, then build the new bathroom with a properly waterproofed shower, good ventilation and the tile and vanity you pick.",
+        "Most of this work needs permits from the Town of Chelmsford: a building permit for framing changes, plus plumbing and electrical permits pulled by licensed trades. We file them and meet the inspectors, so you are not chasing paperwork.",
+      ],
+      links: [
+        { href: "/services/bathroom-remodeling", label: "Bathroom remodeling" },
+        { href: "/services/home-remodeling", label: "Home and interior remodeling" },
+        { href: "/services/basement-renovation", label: "Basement finishing" },
+        { href: "/contact", label: "Get a free estimate" },
+      ],
+    },
+    faqs: [
+      { q: "Do you remodel bathrooms in Chelmsford, MA?", a: "Yes. Bathroom remodels are the most common job we do in Chelmsford, from a tub-to-shower conversion to a full gut remodel with new plumbing, tile and vanity. Call (978) 862-6766 or request a free estimate online." },
+      { q: "Do I need a permit to remodel in Chelmsford?", a: "Usually. Changing walls or framing needs a building permit, and new plumbing or wiring needs plumbing and electrical permits from licensed trades. Swapping a vanity or flooring often does not. The Chelmsford building department decides, and we handle the permits on every job that needs them." },
+      { q: "Do you take smaller repair and interior remodeling jobs in Chelmsford?", a: "Yes, when they are real carpentry or remodeling work, such as rebuilding a rotted subfloor, opening a wall between two rooms, replacing doors and trim or fixing water damage. Tell us what you have and we will say honestly whether we are the right fit." },
+      { q: "Which nearby towns do you serve?", a: "Along with Chelmsford we work in Lowell, Billerica, Tewksbury, Dracut and across Greater Boston and Southern New Hampshire." },
+    ],
     lat: 42.5998,
     lon: -71.3673,
   },

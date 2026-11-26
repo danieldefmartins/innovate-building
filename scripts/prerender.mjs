@@ -63,7 +63,14 @@ for (const a of ssr.BLOG_ARTICLES) {
     title: full.length <= 60 ? full : a.title,
     description: a.metaDescription || a.excerpt,
     type: "article",
+    ...(a.heroImage ? { image: a.heroImage } : {}),
   };
+}
+for (const sv of ssr.SERVICES) {
+  if (sv.metaTitle) pageMeta[`/services/${sv.slug}`] = { title: sv.metaTitle, description: sv.metaDescription || sv.description };
+}
+for (const c of ssr.CITIES) {
+  if (c.metaTitle) pageMeta[`/areas/${c.slug}`] = { title: c.metaTitle, description: c.metaDescription || c.description };
 }
 fs.writeFileSync(path.join(outDir, "meta.json"), JSON.stringify(pageMeta));
 

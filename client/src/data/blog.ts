@@ -22,6 +22,12 @@ export interface BlogArticle {
   heroImage?: string;
   relatedServices: string[];
   relatedCities: string[];
+  /** Optional "Short answer" box shown above the article body. */
+  shortAnswer?: string;
+  /** Optional FAQs shown after the article and emitted as FAQPage JSON-LD. */
+  faqs?: { q: string; a: string }[];
+  /** Last meaningful update (ISO date) for Article JSON-LD. */
+  updatedDate?: string;
 }
 
 // Content is defined inline as JSX factory functions in blog-content.tsx
@@ -29,6 +35,78 @@ export interface BlogArticle {
 // We re-export from there after defining the metadata here.
 
 export const BLOG_ARTICLES: BlogArticle[] = [
+  {
+    slug: "basement-egress-window-ceiling-height-massachusetts",
+    title: "Basement Bedroom Rules in MA: Egress and Ceiling Height",
+    excerpt:
+      "Want a legal bedroom in the basement? The two things that decide it are an emergency escape opening and ceiling height. Here is what Massachusetts inspectors look for and how we solve the usual problems.",
+    content: () => null,
+    publishDate: "2026-11-26",
+    category: "How-To",
+    readTime: "7 min read",
+    metaDescription:
+      "Massachusetts basement bedroom rules: egress window size, window wells, ceiling height under beams and ducts, smoke and CO alarms and permits.",
+    heroImage: "/images/2806dc8e-2499-4d7c-b737-1de435ac7cfe.jpg",
+    relatedServices: ["basement-renovation", "adu-construction"],
+    relatedCities: ["boston", "somerville", "medford"],
+    shortAnswer:
+      "A basement bedroom in Massachusetts needs an emergency escape opening (usually an egress window with about 5.7 sq ft of clear opening, at least 24 inches high and 20 inches wide, with the sill no higher than 44 inches off the floor), enough ceiling height for a habitable room, and smoke and carbon monoxide alarms. Your town's building inspector confirms the exact numbers before you build.",
+    faqs: [
+      { q: "Can I call a basement room a bedroom without an egress window?", a: "Not legally. A room used for sleeping needs an emergency escape opening, either a code-size egress window or a door straight to the outside. Without one the room can be an office, gym or family room, but it should not be listed or used as a bedroom." },
+      { q: "Does a bulkhead count as basement egress?", a: "Sometimes. The model code the Massachusetts residential code is built on allows an exterior bulkhead with stairs to serve as the escape route when it opens directly from the basement and meets the size rules. Many older bulkheads do not. The local inspector decides, so we check it on the first visit." },
+      { q: "How low can ducts and beams hang in a finished basement?", a: "The model code allows beams, girders and ducts to drop to about 6 feet 4 inches above the finished floor while the main ceiling stays near 7 feet. Massachusetts amendments and your inspector have the final word, so measure before you design and plan soffits around the low spots." },
+      { q: "Do I need a permit to add an egress window?", a: "Yes. Cutting a new opening in a foundation wall is structural work, so it needs a building permit, and the new window and well are inspected. We pull the permit as part of the basement job." },
+      { q: "Who can help me plan a basement bedroom near Boston?", a: "We can. Innovate Building finishes basements across Greater Boston and Southern New Hampshire. Call (781) 528-0069 or request a free estimate and we will measure the egress and headroom on the first visit." },
+    ],
+  },
+  {
+    slug: "fiber-cement-vs-vinyl-siding-new-england",
+    title: "Fiber Cement vs. Vinyl Siding for New England Homes",
+    excerpt:
+      "Fiber cement (like James Hardie) or vinyl? How each one handles New England cold, salt air, sun and moisture, what each needs in upkeep, and how we help homeowners choose.",
+    content: () => null,
+    publishDate: "2026-11-26",
+    category: "Local Insights",
+    readTime: "8 min read",
+    metaDescription:
+      "Fiber cement vs. vinyl siding in New England: cold-weather cracking, moisture, paint, fire, historic districts and upkeep. Which fits your house.",
+    heroImage: "/images/IMG_5637.jpeg",
+    relatedServices: ["siding", "windows-doors"],
+    relatedCities: ["boston", "quincy", "newton"],
+    shortAnswer:
+      "For most New England homes fiber cement (such as James Hardie) is the more durable, better-looking choice and stands up to impact, fire and sun, but it costs more and needs repainting over the years. Vinyl costs less and never needs paint, but it gets brittle in deep cold and can warp from reflected sun. The installation details behind either one matter more than the brand.",
+    faqs: [
+      { q: "Is fiber cement or vinyl better for cold New England winters?", a: "Fiber cement. It barely moves with temperature and does not get brittle in the cold. Vinyl expands and shrinks a lot between July and January and can crack if it is hit in deep cold, though a good installation with room to move limits the problems." },
+      { q: "Is insulated vinyl as good as fiber cement?", a: "Insulated vinyl is stiffer and quieter than plain vinyl and adds a little insulation, but it is still vinyl: it moves with temperature and can be damaged by heat. It is a good mid-range option. Fiber cement is still harder to dent, does not burn and holds paint." },
+      { q: "How often does fiber cement siding need painting?", a: "Factory-finished boards usually go many years before needing paint, and site-painted boards sooner, depending on sun exposure and paint quality. South and west walls fade first. The manufacturer's finish warranty is the best guide for your product." },
+      { q: "Can I use vinyl siding in a historic district?", a: "Often not. Many Massachusetts local historic districts limit or review siding materials, and some do not allow vinyl. Check with your town's historic commission before you choose. Fiber cement is accepted more often, but approval is still case by case." },
+      { q: "Do you give free siding estimates in Boston?", a: "Yes. We look at the house, the trim and the condition of the wall and give you a written estimate for fiber cement and vinyl. Call (781) 528-0069 or request one online." },
+    ],
+  },
+  {
+    slug: "attic-conversion-massachusetts",
+    title: "Attic Conversions in Massachusetts: What It Takes",
+    excerpt:
+      "Turning an attic into a bedroom, office or suite can beat building an addition, if the headroom, floor, stairs and insulation work. A Boston-area contractor's checklist.",
+    content: () => null,
+    publishDate: "2026-11-26",
+    category: "How-To",
+    readTime: "8 min read",
+    metaDescription:
+      "Attic conversions in Massachusetts: headroom rules, floor joists, code stairs, egress, insulation, ice dams, dormers and permits. What to check first.",
+    heroImage: "/images/IMG_2317.jpeg",
+    relatedServices: ["home-addition", "home-remodeling", "adu-construction"],
+    relatedCities: ["boston", "cambridge", "arlington"],
+    shortAnswer:
+      "An attic can usually become living space if it has enough headroom (about 7 feet over at least half the room), floor joists that can carry a floor load or can be reinforced, room for a real code-compliant stair, an escape window for any bedroom, and a plan for insulation that keeps heat in without causing ice dams. Dormers fix most headroom problems. It needs a building permit and often an engineer.",
+    faqs: [
+      { q: "How much headroom does an attic conversion need?", a: "Under the model code Massachusetts builds on, a habitable room with a sloped ceiling needs about 7 feet of height over at least half of its required floor area, and floor space under 5 feet tall does not count toward room size. If you fall short, a shed or gable dormer is the usual fix." },
+      { q: "Can I use a pull-down ladder for a finished attic?", a: "No. Once an attic becomes a bedroom, office or other living space it needs a permanent stair that meets code for riser height, tread depth, width, headroom and handrails. Finding room for that stair is often the hardest part of the design." },
+      { q: "Will my attic floor hold a bedroom?", a: "Not always. Many older Massachusetts homes have attic joists sized only to hold up the ceiling below. An engineer checks the span and size, and the fix is usually sistering or adding joists. Roof trusses cannot be cut or converted without an engineered redesign." },
+      { q: "Do I need a permit for an attic conversion in Massachusetts?", a: "Yes. Turning an attic into living space is a change to habitable space and needs a building permit, plus electrical, plumbing and mechanical permits for the trades. Dormers may also need zoning review for height or the number of stories." },
+      { q: "Can my attic become an ADU?", a: "Sometimes. Massachusetts allows one ADU by right on most single-family lots, and an attic unit counts if it meets the size limit, building code and fire separation rules. Separate access is the usual obstacle. We check it during a feasibility visit." },
+    ],
+  },
   {
     slug: "massachusetts-adu-law-2026-guide",
     title: "The New Massachusetts ADU Law Explained: What You Can Build By Right (2026)",

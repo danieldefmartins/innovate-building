@@ -1,4 +1,5 @@
 import { Link } from "wouter";
+import { responsiveImg } from "@/lib/img";
 import { Phone, ArrowLeft, Clock, Calendar } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { PhoneLink } from "@/components/PhoneLink";
@@ -6,7 +7,7 @@ import { PHONE_NUMBERS, COMPANY } from "@/lib/constants";
 import type { BlogArticle } from "@/data/blog";
 import { getRelatedArticles } from "@/data/blog";
 import PageMeta from "@/components/PageMeta";
-import { BreadcrumbSchema } from "@/components/StructuredData";
+import { BreadcrumbSchema, FAQSchema } from "@/components/StructuredData";
 // Side-effect import: injects article content functions
 import "@/data/blog-content";
 
@@ -33,6 +34,30 @@ export default function BlogArticlePage({ article }: BlogArticlePageProps) {
         type="article"
         publishDate={article.publishDate}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "BlogPosting",
+            headline: article.title,
+            description: article.metaDescription,
+            datePublished: article.publishDate,
+            dateModified: article.updatedDate ?? article.publishDate,
+            ...(article.heroImage ? { image: `https://${COMPANY.website}${article.heroImage}` } : {}),
+            mainEntityOfPage: `https://${COMPANY.website}/blog/${article.slug}`,
+            author: { "@type": "Organization", name: COMPANY.name, url: `https://${COMPANY.website}` },
+            publisher: {
+              "@type": "Organization",
+              name: COMPANY.name,
+              logo: { "@type": "ImageObject", url: `https://${COMPANY.website}/images/logo/Innovate-Official-logo-Horizontal.png` },
+            },
+          }),
+        }}
+      />
+      {article.faqs && article.faqs.length > 0 && (
+        <FAQSchema faqs={article.faqs.map((f) => ({ question: f.q, answer: f.a }))} />
+      )}
       <BreadcrumbSchema items={[
         { name: "Home", url: "/" },
         { name: "Blog", url: "/blog" },
@@ -71,14 +96,34 @@ export default function BlogArticlePage({ article }: BlogArticlePageProps) {
         <div className="container max-w-3xl">
           {article.heroImage && (
             <img
-              src={article.heroImage}
+              {...responsiveImg(article.heroImage, "(min-width: 768px) 768px, 100vw")}
               alt={article.title}
               className="w-full rounded-lg mb-8 aspect-[2/1] object-cover"
             />
           )}
+          {article.shortAnswer && (
+            <div className="mb-8 rounded-lg border-l-4 border-accent bg-muted p-5">
+              <p className="text-lg leading-relaxed">
+                <strong className="font-display">Short answer:</strong> {article.shortAnswer}
+              </p>
+            </div>
+          )}
           <div className="prose prose-lg max-w-none prose-headings:font-display prose-headings:text-foreground prose-a:text-accent prose-a:no-underline hover:prose-a:underline prose-strong:text-foreground">
             <Content />
           </div>
+          {article.faqs && article.faqs.length > 0 && (
+            <div className="mt-12">
+              <h2 className="text-heading text-2xl md:text-3xl mb-6">Frequently asked questions</h2>
+              <div className="space-y-6">
+                {article.faqs.map((f) => (
+                  <div key={f.q} className="border-b border-border pb-6">
+                    <h3 className="font-display font-bold text-lg mb-2">{f.q}</h3>
+                    <p className="text-muted-foreground leading-relaxed">{f.a}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
         </div>
       </section>
 
@@ -94,7 +139,7 @@ export default function BlogArticlePage({ article }: BlogArticlePageProps) {
                     {rel.heroImage && (
                       <div className="aspect-[16/10] overflow-hidden">
                         <img
-                          src={rel.heroImage}
+                          {...responsiveImg(rel.heroImage, "(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw")}
                           alt={rel.title}
                           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                         />

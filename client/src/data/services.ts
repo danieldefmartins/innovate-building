@@ -25,6 +25,15 @@ export interface ServiceData {
   benefits: string[];
   process: { step: string; description: string }[];
   faqs: { q: string; a: string }[];
+  /** English-only SEO title/description (≤60 / ≤155 chars). Falls back to "<title> in Greater Boston". */
+  metaTitle?: string;
+  metaDescription?: string;
+  /** English-only local section shown under the hero. */
+  intro?: {
+    heading: string;
+    paragraphs: string[];
+    links?: { href: string; label: string }[];
+  };
 }
 
 export const SERVICES: ServiceData[] = [
@@ -111,7 +120,10 @@ export const SERVICES: ServiceData[] = [
     icon: Bath,
     description:
       "Transform your bathroom into a spa-like retreat. From powder rooms to master bath renovations, we handle plumbing, tile, fixtures, and everything in between.",
-    heroTitle: "BATHROOM RENOVATION SPECIALISTS",
+    heroTitle: "BATHROOM REMODELING IN BOSTON",
+    metaTitle: "Bathroom Remodeling in Boston, MA | Innovate Building",
+    metaDescription:
+      "Bathroom remodeling in Boston and Greater Boston: walk-in showers, tub-to-shower conversions, tile and vanities. Plumbing and permits handled.",
     heroSubtitle:
       "From outdated to outstanding. Our in-house team handles every aspect of your bathroom renovation — plumbing, tile, electrical, and finishing — with dedicated in-house teams.",
     features: [
@@ -140,6 +152,8 @@ export const SERVICES: ServiceData[] = [
       { q: "How long does a bathroom remodel take?", a: "Most bathroom renovations take 2-4 weeks depending on scope and complexity." },
       { q: "Can you add a bathroom where there isn't one?", a: "Yes — we can add bathrooms in basements, under stairs, or convert closet spaces. We handle all the plumbing and structural work." },
       { q: "Do you do walk-in shower conversions?", a: "Yes, this is one of our most popular services. We remove the tub and build a custom tiled walk-in shower." },
+      { q: "Do I need a permit to remodel a bathroom in Massachusetts?", a: "Usually, yes. Moving or adding plumbing needs a plumbing permit pulled by a licensed plumber, new circuits need an electrical permit, and changing walls or framing needs a building permit. A like-for-like swap of a vanity or toilet often does not. Your town's building department makes the final call, and we pull the permits on every job that needs them." },
+      { q: "Do you remodel bathrooms outside Boston, like Chelmsford or Lowell?", a: "Yes. We work across Greater Boston, the Merrimack Valley (Chelmsford, Lowell, Billerica, Tewksbury and nearby towns) and Southern New Hampshire. Call or send photos of the bathroom for a free estimate." },
     ],
   },
   {
@@ -187,7 +201,22 @@ export const SERVICES: ServiceData[] = [
     icon: ArrowDown,
     description:
       "Unlock your home's hidden potential. We transform unfinished basements into beautiful living spaces — home offices, gyms, entertainment rooms, or extra bedrooms.",
-    heroTitle: "BASEMENT FINISHING & RENOVATION",
+    heroTitle: "BASEMENT REMODELING & FINISHING IN BOSTON",
+    metaTitle: "Basement Remodeling in Boston, MA | Innovate Building",
+    metaDescription:
+      "Basement remodeling and finishing in Boston and Greater Boston: moisture control first, then egress, ceiling height, baths, permits and the full build-out.",
+    intro: {
+      heading: "Basement remodeling in Boston-area homes",
+      paragraphs: [
+        "Most basements around Boston were never meant to be lived in. Older houses in Dorchester, Somerville or Medford often sit on fieldstone or brick foundations that let water through every spring. Newer poured-concrete basements are drier but still sweat in July. So every basement remodel we do starts with water: where it gets in, where it can drain, and whether the space needs an interior drain and sump pump before a single stud goes up.",
+        "The next questions are headroom and exits. Ducts, beams and the main drain line usually hang lower than people expect, and a room you plan to call a bedroom needs an egress window or door that meets code. We measure those on the first visit, so you know early whether the layout you want will pass inspection or needs a soffit, a re-routed duct or a new window well.",
+        "After that it is a normal remodel done in the right order: permits, framing with moisture-tolerant materials, electrical, plumbing for a bathroom or wet bar, insulation, inspections, drywall and finishes. We handle the whole sequence, including the permit and the final sign-off from your building department.",
+      ],
+      links: [
+        { href: "/blog/basement-egress-window-ceiling-height-massachusetts", label: "Basement bedroom rules in Massachusetts: egress windows and ceiling height" },
+        { href: "/blog/basement-finishing-boston-complete-guide", label: "Basement finishing in Boston: costs, moisture and layouts" },
+      ],
+    },
     heroSubtitle:
       "Your basement is the easiest way to add livable square footage without an addition. We handle waterproofing, framing, electrical, plumbing, and finishing — all in-house.",
     features: [
@@ -216,6 +245,9 @@ export const SERVICES: ServiceData[] = [
       { q: "How much does it cost to finish a basement?", a: "Costs vary by size and scope. A basic finish might start around $30-50/sq ft, while higher-end finishes with bathrooms run $60-100+/sq ft. We provide free detailed estimates." },
       { q: "Does a finished basement add home value?", a: "Yes — a finished basement typically recoups 70-75% of costs at resale and adds significant livable space." },
       { q: "What about moisture issues?", a: "We always assess and address moisture before finishing. Waterproofing is step one — we won't finish a wet basement." },
+      { q: "Do I need a permit to remodel a basement in Boston?", a: "Yes. Finishing or remodeling a basement in Boston (and in almost every Massachusetts town) needs a building permit, plus electrical and plumbing permits for new circuits or a bathroom. Inspections happen at rough framing, rough electrical and plumbing, insulation and final. We pull the permits and meet the inspectors." },
+      { q: "Can I put a legal bedroom in my basement?", a: "Often, yes, if the room has an emergency escape opening (an egress window or a door to the outside), enough ceiling height and working smoke and CO alarms. Your local building department has the final word on the exact sizes, so we confirm them before design." },
+      { q: "My basement ceiling is low. Can it still be finished?", a: "Usually. We can box ducts and pipes into soffits, re-route some runs, or use a thinner ceiling. Lowering the floor (underpinning) is possible but expensive, so we look at every cheaper option first and tell you plainly if the space will not meet the height rules for a habitable room." },
     ],
   },
   {
@@ -263,7 +295,23 @@ export const SERVICES: ServiceData[] = [
     icon: PlusCircle,
     description:
       "Expand your living space with a professionally built home addition. Second floors, in-law suites, bump-outs, and garage conversions — all done in-house.",
-    heroTitle: "HOME ADDITION SPECIALISTS",
+    heroTitle: "HOME ADDITIONS IN BOSTON & GREATER BOSTON",
+    metaTitle: "Home Addition Contractor in Boston | Innovate Building",
+    metaDescription:
+      "Home additions in Boston and Greater Boston: second stories, bump-outs, in-law suites and dormers. Zoning, engineering, permits and the build.",
+    intro: {
+      heading: "Building an addition on a Boston-area lot",
+      paragraphs: [
+        "In Boston and the inner suburbs the first limit on an addition is usually the lot, not the budget. Setbacks, lot coverage, height limits and floor-area rules decide whether you can go out, so many projects end up going up instead: a second story, a full dormer, or an addition over an existing garage. We check your zoning before anyone draws, because a plan that needs a variance can add months.",
+        "The second limit is the house you already have. An older colonial or triple-decker may need new footings, a beefed-up first floor or upgraded electrical service before it can carry more house. Foundations for a new addition go below the frost line, which is why ground work is best started before the hard freeze or after the thaw.",
+        "We coordinate the architect or designer and the structural engineer, file the permits, and build the addition with matching siding, trim and rooflines so it reads as part of the original house.",
+      ],
+      links: [
+        { href: "/blog/home-addition-cost-boston-2026", label: "How much a home addition costs in Boston" },
+        { href: "/blog/home-addition-vs-moving-boston", label: "Home addition vs. moving in Boston" },
+        { href: "/blog/attic-conversion-massachusetts", label: "Attic conversions: the addition you already have" },
+      ],
+    },
     heroSubtitle:
       "Love your neighborhood but need more space? A home addition is the smart alternative to moving. We build additions that look like they were always part of your home.",
     features: [
@@ -292,6 +340,8 @@ export const SERVICES: ServiceData[] = [
       { q: "Do I need special permits for an addition?", a: "Yes — additions require building permits and often zoning review. We handle the entire permitting process." },
       { q: "Will an addition match my existing home?", a: "Absolutely. We carefully match siding, roofing, and architectural details so the addition looks original." },
       { q: "How much does a home addition cost?", a: "Costs vary significantly by type and size. A basic bump-out might be $50-80K while a second-story addition can be $150-300K+. We provide detailed free estimates." },
+      { q: "Can we live in the house during an addition?", a: "For most bump-outs and rear additions, yes. The new space is built and closed in before we open the wall to the existing house. Second-story additions are harder because the roof comes off, so some families move out for part of the job. We plan that with you before work starts." },
+      { q: "How long does a home addition take in Greater Boston?", a: "Design, engineering and permits often take two to four months, longer if zoning relief is needed. Construction for a typical single-room or bump-out addition runs about three to five months, and a second story takes longer." },
     ],
   },
   {
@@ -301,7 +351,21 @@ export const SERVICES: ServiceData[] = [
     icon: Paintbrush,
     description:
       "Protect and beautify your home with professional siding installation. Vinyl, fiber cement, and wood siding installed by experienced in-house crews.",
-    heroTitle: "SIDING & EXTERIOR SERVICES",
+    heroTitle: "JAMES HARDIE, FIBER CEMENT & VINYL SIDING IN BOSTON",
+    metaTitle: "James Hardie Siding Contractor in Boston | Innovate Building",
+    metaDescription:
+      "Fiber cement (including James Hardie) and vinyl siding replacement in Boston and Greater Boston. Trim and flashing done right. Free estimates.",
+    intro: {
+      heading: "Siding replacement for New England weather",
+      paragraphs: [
+        "Siding in Massachusetts takes freeze-thaw cycles, wind-driven rain off the coast and a lot of sun on the south walls. Most siding failures we see are not the boards themselves but what is behind them: missing flashing over windows, no gap at the bottom of the wall, or old sheathing that has been wet for years. A siding job is the one chance to fix those, so we strip, inspect and repair the wall before new siding goes on.",
+        "We install fiber cement siding, including James Hardie, and vinyl and insulated vinyl. Fiber cement holds paint well, does not melt from a grill or a neighbor's reflective windows and has the look of painted wood. Vinyl costs less and never needs paint. We walk you through both on your own house, with your trim details and budget in front of us.",
+      ],
+      links: [
+        { href: "/blog/fiber-cement-vs-vinyl-siding-new-england", label: "Fiber cement vs. vinyl siding for New England homes" },
+        { href: "/blog/siding-replacement-guide-massachusetts", label: "Siding replacement in Massachusetts: materials, costs and timing" },
+      ],
+    },
     heroSubtitle:
       "Your home's exterior is its first impression and its first defense against New England weather. We install premium siding that looks great and lasts decades.",
     features: [
@@ -330,6 +394,8 @@ export const SERVICES: ServiceData[] = [
       { q: "What siding material is best?", a: "For most Greater Boston homes, we recommend James Hardie fiber cement for durability and curb appeal, or vinyl for budget-friendly performance." },
       { q: "How long does siding last?", a: "Vinyl siding lasts 20-40 years, fiber cement 30-50 years, and properly maintained wood can last decades." },
       { q: "Can you add insulation under new siding?", a: "Yes — we often add rigid foam insulation when re-siding, which can significantly improve your home's energy efficiency." },
+      { q: "Do you offer free siding estimates in Boston?", a: "Yes. We come out, measure the house, look at the trim and the condition of the wall, and give you a free written estimate for fiber cement, James Hardie or vinyl siding. You can also call or send photos to get started." },
+      { q: "Do I need a permit to replace siding in Massachusetts?", a: "In most Massachusetts towns, yes. Re-siding is usually a building permit, and the contractor pulling it must be registered for home improvement work. Homes in historic districts may also need approval for the material and look. We check with your town and file the permit." },
     ],
   },
   {
@@ -415,7 +481,10 @@ export const SERVICES: ServiceData[] = [
     icon: Warehouse,
     description:
       "Design-build accessory dwelling units across Greater Boston. Massachusetts now allows ADUs up to 900 sq ft by right on single-family lots — we handle feasibility, design, permits, and construction start to finish.",
-    heroTitle: "ADU CONSTRUCTION IN MASSACHUSETTS",
+    heroTitle: "ADU CONTRACTORS IN BOSTON & MASSACHUSETTS",
+    metaTitle: "ADU Contractors in Boston, MA | Innovate Building",
+    metaDescription:
+      "ADU design and construction in Boston and Greater Boston: feasibility, permits and the build for backyard cottages and garage or basement units.",
     heroSubtitle:
       "Massachusetts changed the rules — you can now build an accessory dwelling unit on your property by right, no special permit needed. From backyard cottages to garage conversions and in-law suites, we design, permit, and build rental-ready ADUs.",
     features: [

@@ -1663,6 +1663,252 @@ function AduFinancing() {
   );
 }
 
+// ─── Basement bedroom rules: egress and ceiling height (MA) ─────────────────
+
+function BasementEgressCeilingMA() {
+  return (
+    <>
+      <p>
+        Most basement projects we price around Boston start with the same request: a family room, a bathroom, and "maybe a bedroom for when my parents visit." The first two are straightforward. The bedroom depends on two things you cannot fix with finishes: a way out in a fire, and enough height to stand up. This guide covers what Massachusetts inspectors look for on both, and what we do when a basement comes up short.
+      </p>
+      <p>
+        One note before the numbers. The Massachusetts residential code (780 CMR) is built on the International Residential Code with state amendments, and your local building inspector interprets it. The figures below are the common ones. Confirm them with your building department before you design.
+      </p>
+
+      <h2>Rule 1: an emergency escape opening</h2>
+      <p>
+        Any room used for sleeping needs an emergency escape and rescue opening. In a basement that is usually an egress window, sometimes a door straight to the outside. The common requirements for an egress window are:
+      </p>
+      <ul>
+        <li><strong>Net clear opening of about 5.7 sq ft</strong> (5.0 sq ft when the sill is at ground level). This is the open area when the sash is fully open, not the size of the glass.</li>
+        <li><strong>At least 24 inches of clear height and 20 inches of clear width.</strong> A window can meet one and fail the other, so check both.</li>
+        <li><strong>Sill no more than 44 inches above the floor.</strong> A built-in step under the window is generally not accepted as a fix.</li>
+        <li><strong>Operable from inside without keys or tools.</strong> Bars and grates must release from inside.</li>
+      </ul>
+      <p>
+        Casement windows give the most clear opening for their size, which is why most basement egress windows we install are casements. A sliding or double-hung window has to be much bigger to get the same opening.
+      </p>
+
+      <h3>The window well</h3>
+      <p>
+        If the window sits below grade, it needs a well in front of it. The usual rule is a well at least 9 sq ft in area that projects at least 36 inches out from the wall, so a person can actually climb out. Wells deeper than 44 inches need a permanent ladder or steps. In New England you also want a drain at the bottom of the well tied to a footing drain or a gravel bed, and a cover that sheds snow but opens easily from below.
+      </p>
+
+      <h3>What about the bulkhead?</h3>
+      <p>
+        Plenty of Massachusetts houses have a steel bulkhead over the basement stairs. When it opens directly from the basement and meets the size rules it can count as the escape route, but many older ones were never built for that and the room it serves still has to be reachable without passing through a locked area. Ask your inspector before counting on it.
+      </p>
+
+      <ArticleCTA />
+
+      <h2>Rule 2: ceiling height</h2>
+      <p>
+        The model code asks for about 7 feet of ceiling height in habitable rooms, including basement rooms. Beams, girders, ducts and pipes are allowed to project lower, down to about 6 feet 4 inches above the finished floor. Massachusetts amendments and local interpretation can differ, so we measure and confirm before drawing anything.
+      </p>
+      <p>
+        Measure from where the <em>finished</em> floor will be, not from the slab. Subfloor panels, a floating floor and carpet pad can take an inch or more, and a sloped slab can take more in one corner. We typically find the trouble spots are:
+      </p>
+      <ul>
+        <li><strong>The main beam</strong> running down the middle of the house, often a steel I-beam or built-up wood beam.</li>
+        <li><strong>The main supply and return ducts</strong> coming off the furnace, which are usually the lowest thing in the basement.</li>
+        <li><strong>The main drain line</strong>, which has to keep its slope and cannot simply be raised.</li>
+      </ul>
+
+      <h3>Fixes when the ceiling is low</h3>
+      <ul>
+        <li><strong>Soffits</strong> that box in the beam and main ducts along one line, so the rest of the room keeps full height.</li>
+        <li><strong>Re-routing branch ducts and pipes</strong> up into the joist bays instead of below them.</li>
+        <li><strong>A thinner ceiling</strong>, or a ceiling between the joists, where the height is borderline.</li>
+        <li><strong>Lowering the floor (underpinning)</strong>. It works, but it is structural, slow and expensive. We only recommend it after the cheaper options are ruled out.</li>
+      </ul>
+
+      <h2>Alarms, heat and the rest of the checklist</h2>
+      <ul>
+        <li><strong>Smoke alarms</strong> in the bedroom, outside it, and on the basement level, interconnected with the rest of the house as the code requires.</li>
+        <li><strong>Carbon monoxide alarms.</strong> Massachusetts requires CO alarms on every level of homes with fuel-burning equipment or an attached garage, and a basement bedroom is often a few feet from the furnace or boiler.</li>
+        <li><strong>Heat and fresh air.</strong> A bedroom needs a permanent heat source, and basements need dehumidification in summer.</li>
+        <li><strong>Moisture first.</strong> None of this matters if the basement takes water. Our{" "}
+          <Link href="/blog/basement-finishing-boston-complete-guide" className="text-accent hover:underline">basement finishing guide</Link>{" "}
+          covers waterproofing and costs.
+        </li>
+      </ul>
+
+      <h2>Permits and inspections</h2>
+      <p>
+        Finishing a basement needs a building permit, and the egress window cut is structural work under that permit. Electrical and plumbing permits are pulled by the licensed trades. Inspectors usually see the job at rough framing, rough trades, insulation and final. If you plan to rent the space, the{" "}
+        <Link href="/services/adu-construction" className="text-accent hover:underline">ADU rules</Link>{" "}
+        add their own requirements.
+      </p>
+      <p>
+        We handle all of this as part of a{" "}
+        <Link href="/services/basement-renovation" className="text-accent hover:underline">basement remodel in Boston and Greater Boston</Link>: measuring headroom and egress on the first visit, cutting and setting the window and well, and getting the final sign-off. If you are not sure your basement can hold a bedroom,{" "}
+        <Link href="/contact" className="text-accent hover:underline">ask for a free estimate</Link>{" "}
+        and we will tell you on site.
+      </p>
+
+      <ArticleCTA />
+    </>
+  );
+}
+
+// ─── Fiber cement vs. vinyl siding in New England ───────────────────────────
+
+function FiberCementVsVinylNE() {
+  return (
+    <>
+      <p>
+        When homeowners in Greater Boston ask us about new siding, the choice almost always comes down to fiber cement (James Hardie is the brand most people know) or vinyl. Both can last decades on a New England house. They fail in different ways, they cost different amounts, and they suit different houses. Here is how we explain the difference on site.
+      </p>
+
+      <h2>How each one handles New England weather</h2>
+      <h3>Cold and freeze-thaw</h3>
+      <p>
+        Vinyl moves a lot with temperature. A long run of vinyl can grow and shrink noticeably between a July afternoon and a January night, which is why it has to be hung loosely on the nails with gaps at every corner and window. In deep cold it also gets brittle. A hockey puck, a snowblower throwing ice or a ladder dropped against the wall can crack it.
+      </p>
+      <p>
+        Fiber cement barely moves with temperature and does not get brittle. Its weak spot is water at the cut edges and the bottom edge, so manufacturers call for clearance above the ground, roofs and decks, and for sealed or primed cuts. When those details are skipped, the boards can swell and the paint can fail early.
+      </p>
+
+      <h3>Sun and heat</h3>
+      <p>
+        Dark vinyl fades and can warp in strong sun. A newer problem is reflected sunlight from a neighbor's energy-efficient windows, which can focus enough heat to melt a stripe into vinyl siding. Fiber cement does not melt. Its paint fades over time, mostly on south and west walls.
+      </p>
+
+      <h3>Salt air and wind</h3>
+      <p>
+        Near the coast, from the North Shore down to the South Shore, both materials hold up to salt better than wood. Wind is the bigger issue: vinyl relies on its locking edge and correct nailing to stay on in a nor'easter. Fiber cement is heavier and face-nailed or blind-nailed into framing, so it rarely blows off when installed to the manufacturer's instructions.
+      </p>
+
+      <ArticleCTA />
+
+      <h2>Upkeep over the years</h2>
+      <ul>
+        <li><strong>Vinyl:</strong> wash it now and then. It never needs paint, but you cannot easily change the color later, and a cracked piece has to be unzipped and replaced. Matching an old color years later can be hard.</li>
+        <li><strong>Fiber cement:</strong> factory-finished boards hold color for many years. Eventually the house gets repainted like a wood house, but less often. Damaged boards can be replaced and painted to match.</li>
+      </ul>
+
+      <h2>Look, fire and resale</h2>
+      <p>
+        Fiber cement has the crisp shadow lines and painted look of wood clapboard or shingles, which matters on colonials, capes and Victorians. It is non-combustible, which some homeowners and insurers care about when houses are close together. Vinyl has improved a lot, and insulated vinyl panels are stiffer and straighter than the thin vinyl of the 1990s, but up close most people can still tell.
+      </p>
+      <p>
+        If your house is in a local historic district, check with the historic commission first. Some districts in Massachusetts do not allow vinyl, and approval for fiber cement is case by case.
+      </p>
+
+      <h2>Cost, in plain terms</h2>
+      <p>
+        Vinyl is the lower-cost option. Fiber cement costs more in material and much more in labor, because the boards are heavy, have to be cut with dust control and need more careful trim and flashing work. Our{" "}
+        <Link href="/blog/siding-replacement-guide-massachusetts" className="text-accent hover:underline">siding replacement guide</Link>{" "}
+        has typical ranges. Your real number depends on the house: stories, trim, windows and how much rotted sheathing turns up once the old siding comes off.
+      </p>
+
+      <h2>What matters more than the material</h2>
+      <p>
+        Most siding problems we are called to fix come from the installation, not the product. Whatever you pick, ask your contractor how they will handle:
+      </p>
+      <ul>
+        <li>Housewrap and flashing tape at every window and door</li>
+        <li>Kick-out flashing where a roof meets a wall</li>
+        <li>Clearance at the ground, roofs and decks</li>
+        <li>Repairing rotted sheathing and sill plates before new siding goes on</li>
+        <li>Whether to add rigid foam insulation while the walls are open</li>
+      </ul>
+
+      <h2>How we help you choose</h2>
+      <p>
+        On a site visit we look at your trim, windows, exposure and budget and price both options side by side. We install fiber cement, including James Hardie, and vinyl and insulated vinyl. See our{" "}
+        <Link href="/services/siding" className="text-accent hover:underline">siding services in Boston</Link>, or{" "}
+        <Link href="/contact" className="text-accent hover:underline">request a free siding estimate</Link>.
+      </p>
+
+      <ArticleCTA />
+    </>
+  );
+}
+
+// ─── Attic conversions in Massachusetts ─────────────────────────────────────
+
+function AtticConversionMA() {
+  return (
+    <>
+      <p>
+        In a lot of Boston-area houses, the cheapest new room is already framed and roofed. Capes, colonials, bungalows and the top floor of many two-families have attics big enough to stand in. Turning one into a bedroom, office or small suite costs less than an addition because the foundation and roof are already there. Whether yours can be converted comes down to five checks.
+      </p>
+      <p>
+        The rules below come from the model code that the Massachusetts residential code (780 CMR) is built on. Your local building department interprets them, so confirm the details for your town.
+      </p>
+
+      <h2>1. Headroom</h2>
+      <p>
+        A habitable room with a sloped ceiling needs about 7 feet of height over at least half of its required floor area, and any floor area under 5 feet tall does not count toward the room's size. A habitable room also has to be at least 70 sq ft and at least 7 feet in any direction.
+      </p>
+      <p>
+        Measure from the top of the future floor to the underside of the rafters (or the collar ties) at the peak and see how wide the 7-foot strip is. Steep roofs on capes and Victorians often pass. Shallow ranch and 1950s roofs often do not.
+      </p>
+      <p>
+        <strong>Dormers fix most headroom problems.</strong> A shed dormer across the back of a cape can turn a cramped half-story into full-height rooms. A pair of gable dormers keeps the front of the house looking original. Dormers are structural and can bring zoning questions about height and stories, so check them early.
+      </p>
+
+      <h2>2. The floor</h2>
+      <p>
+        Attic floor joists in many older Massachusetts homes were sized to hold up the plaster ceiling below, not people, beds and bookcases. An engineer checks the span and size against the load for the new use. The usual fix is sistering new joists alongside the old ones or adding joists between them, which also lets us level the floor.
+      </p>
+      <p>
+        If the roof is framed with engineered trusses (common in houses built from the 1970s on), the webs inside the attic cannot be cut. Converting a truss attic means a full structural redesign, which often makes an addition the better choice.
+      </p>
+
+      <ArticleCTA />
+
+      <h2>3. A real stair</h2>
+      <p>
+        A pull-down ladder does not work for living space. The attic needs a permanent stair that meets code for riser height, tread depth, width, headroom over the stair and handrails. The stair usually has to land in a hallway on the floor below, and finding that space is often the hardest part of the design. Sometimes a closet gives way, sometimes the stair sits under a new dormer to get its headroom.
+      </p>
+
+      <h2>4. Escape, fire and alarms</h2>
+      <ul>
+        <li><strong>An escape window</strong> for any bedroom, sized like a basement egress window (about 5.7 sq ft of clear opening, sill no higher than 44 inches). Gable-end windows or a dormer window usually serve.</li>
+        <li><strong>Smoke and CO alarms</strong> on the new level, tied into the rest of the house as the code requires.</li>
+        <li>In a two-family or if the attic becomes a separate unit, <strong>fire separation</strong> between units becomes a big part of the job.</li>
+      </ul>
+
+      <h2>5. Insulation, ventilation and ice dams</h2>
+      <p>
+        This is the part that separates a comfortable attic room from one that is freezing in January and roasting in July. Once the attic is living space, the insulation moves from the attic floor to the roof slope and the short kneewalls. There are two ways to do it:
+      </p>
+      <ul>
+        <li><strong>Vented roof:</strong> baffles keep an air channel from soffit to ridge, with insulation below. Rafter depth often limits how much insulation fits.</li>
+        <li><strong>Unvented roof:</strong> closed-cell spray foam or rigid foam against the roof deck. It gets more insulation into shallow rafters but has to be designed for it.</li>
+      </ul>
+      <p>
+        In New England, poor air sealing and thin insulation at the roof slope are what cause ice dams: heat leaks out, melts snow on the roof, and the water refreezes at the cold eaves. A converted attic done right should reduce ice dams, not create them. Heating and cooling are usually a ductless mini-split, because the existing system rarely has capacity to spare for a new floor.
+      </p>
+
+      <h2>Permits, zoning and timeline</h2>
+      <p>
+        An attic conversion needs a building permit, plus electrical, plumbing (for a bathroom) and mechanical permits. Dormers can trigger zoning review for height or the number of stories, especially in denser towns. Plan on design, engineering and permits first, then a construction phase that is usually shorter than an addition because the shell already exists.
+      </p>
+      <p>
+        If you want the attic as a rental or in-law unit, Massachusetts now allows one{" "}
+        <Link href="/services/adu-construction" className="text-accent hover:underline">ADU by right</Link>{" "}
+        on most single-family lots, and an attic unit can qualify if it meets the size, code and access rules.
+      </p>
+
+      <h2>Attic conversion or addition?</h2>
+      <p>
+        If your attic passes the five checks, converting it is almost always cheaper than building out. If it fails on trusses or headroom that dormers cannot fix, a{" "}
+        <Link href="/services/home-addition" className="text-accent hover:underline">home addition</Link>{" "}
+        may be the better money. We look at both on the same visit. For whole-floor projects see our{" "}
+        <Link href="/services/home-remodeling" className="text-accent hover:underline">home remodeling</Link>{" "}
+        page, or{" "}
+        <Link href="/contact" className="text-accent hover:underline">book a free estimate</Link>{" "}
+        and we will measure your attic.
+      </p>
+
+      <ArticleCTA />
+    </>
+  );
+}
+
 // ─── Assign content functions to articles ───────────────────────────────────
 
 const CONTENT_MAP: Record<string, () => React.ReactNode> = {
@@ -1691,6 +1937,9 @@ const CONTENT_MAP: Record<string, () => React.ReactNode> = {
   "garage-conversion-adu-massachusetts": GarageConversionAdu,
   "adu-for-family-multigenerational-massachusetts": AduFamily,
   "adu-financing-massachusetts": AduFinancing,
+  "basement-egress-window-ceiling-height-massachusetts": BasementEgressCeilingMA,
+  "fiber-cement-vs-vinyl-siding-new-england": FiberCementVsVinylNE,
+  "attic-conversion-massachusetts": AtticConversionMA,
 };
 
 // Inject content into each article

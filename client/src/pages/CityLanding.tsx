@@ -7,7 +7,7 @@ import { PhoneLink } from "@/components/PhoneLink";
 import { SERVICES } from "@/data/services";
 import type { CityData } from "@/data/cities";
 import PageMeta from "@/components/PageMeta";
-import { BreadcrumbSchema } from "@/components/StructuredData";
+import { BreadcrumbSchema, FAQSchema } from "@/components/StructuredData";
 
 interface CityLandingProps {
   city: CityData;
@@ -19,9 +19,12 @@ export default function CityLanding({ city }: CityLandingProps) {
   return (
     <div className="min-h-screen">
       <PageMeta
-        title={`General Contractor in ${city.name}, ${city.stateAbbr} | ${COMPANY.shortName}`}
-        description={city.description}
+        title={city.metaTitle ?? `General Contractor in ${city.name}, ${city.stateAbbr} | ${COMPANY.shortName}`}
+        description={city.metaDescription ?? city.description}
       />
+      {city.faqs && city.faqs.length > 0 && (
+        <FAQSchema faqs={city.faqs.map((f) => ({ question: f.q, answer: f.a }))} />
+      )}
       <BreadcrumbSchema items={[
         { name: "Home", url: "/" },
         { name: "Areas We Serve", url: "/areas-we-serve" },
@@ -108,6 +111,29 @@ export default function CityLanding({ city }: CityLandingProps) {
         </div>
       </section>
 
+      {/* Local section */}
+      {city.local && (
+        <section className="py-10 md:py-16">
+          <div className="container max-w-3xl">
+            <h2 className="text-display text-2xl sm:text-3xl md:text-4xl mb-6">{city.local.heading}</h2>
+            <div className="space-y-4 text-lg leading-relaxed text-muted-foreground">
+              {city.local.paragraphs.map((p, i) => (
+                <p key={i}>{p}</p>
+              ))}
+            </div>
+            {city.local.links && city.local.links.length > 0 && (
+              <div className="mt-6 flex flex-wrap gap-3">
+                {city.local.links.map((l) => (
+                  <Link key={l.href} href={l.href} className="px-4 py-2 rounded-lg border border-border text-sm font-semibold text-accent hover:border-accent">
+                    {l.label}
+                  </Link>
+                ))}
+              </div>
+            )}
+          </div>
+        </section>
+      )}
+
       {/* Why Choose Us for this city */}
       <section className="section-divider bg-primary text-white py-10 md:py-20">
         <div className="container">
@@ -124,7 +150,7 @@ export default function CityLanding({ city }: CityLandingProps) {
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
                 {[
-                  `Serving ${city.name} for ${COMPANY.yearsInBusiness}+ years`,
+                  `Serving ${city.name} for ${COMPANY.yearsInBusiness} years`,
                   "Experienced in-house crews",
                   "Licensed and fully insured",
                   "Free on-site estimates",
@@ -184,6 +210,25 @@ export default function CityLanding({ city }: CityLandingProps) {
                 <span key={n} className="px-4 py-2 bg-muted rounded-lg text-sm font-medium">
                   {n}
                 </span>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* FAQs */}
+      {city.faqs && city.faqs.length > 0 && (
+        <section className="section-divider bg-muted py-10 md:py-16">
+          <div className="container">
+            <h2 className="text-display text-2xl sm:text-3xl md:text-4xl text-center mb-6 md:mb-10">
+              {city.name.toUpperCase()} FAQ
+            </h2>
+            <div className="max-w-3xl mx-auto space-y-4">
+              {city.faqs.map((faq) => (
+                <Card key={faq.q} className="p-6 border border-border">
+                  <h3 className="text-heading text-lg mb-2">{faq.q}</h3>
+                  <p className="text-muted-foreground leading-relaxed">{faq.a}</p>
+                </Card>
               ))}
             </div>
           </div>
