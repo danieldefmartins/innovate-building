@@ -85,11 +85,11 @@ export default function Contact() {
                     <div className="w-12 h-12 bg-accent/10 rounded-lg flex items-center justify-center shrink-0">
                       <Mail className="w-6 h-6 text-accent" />
                     </div>
-                    <div>
+                    <div className="min-w-0">
                       <h3 className="text-heading text-lg mb-1">Email</h3>
                       <a
                         href={`mailto:${COMPANY.email}`}
-                        className="text-accent font-bold text-lg hover:underline"
+                        className="text-accent font-bold text-lg hover:underline [overflow-wrap:anywhere]"
                       >
                         {COMPANY.email}
                       </a>
