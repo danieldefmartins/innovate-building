@@ -20,6 +20,7 @@ export default function BlogArticlePage({ article }: BlogArticlePageProps) {
   const Content = article.content;
 
   const publishDate = new Date(article.publishDate).toLocaleDateString("en-US", {
+    timeZone: "UTC",
     month: "long",
     day: "numeric",
     year: "numeric",

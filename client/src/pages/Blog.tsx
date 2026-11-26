@@ -99,6 +99,7 @@ export default function Blog() {
                     <div className="flex items-center gap-3 mt-4 text-xs text-muted-foreground">
                       <time dateTime={article.publishDate}>
                         {new Date(article.publishDate).toLocaleDateString("en-US", {
+                          timeZone: "UTC",
                           month: "short",
                           day: "numeric",
                           year: "numeric",
